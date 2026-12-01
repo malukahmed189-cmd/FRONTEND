@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Congratulations my friend 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Cairo:wght@400;600&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="stage">
+        <div id="intro">
+            <h1>Congratulations my friend  🎉</h1>
+            <p class="sub">There's a message just for you</p>
+            <button class="envelope" id="env" aria-label="Open the letter">
+                <div class="env" id="envInner" style="position:absolute;inset:0">
+                    <div class="env-body"></div>
+                    <div class="letter"></div>
+                    <div class="env-front"></div>
+                    <div class="flap"></div>
+                    <div class="seal">💌</div>
+                </div>
+            </button>
+            <p class="hint">Tap the envelope ✨</p>
+        </div>
+
+        <div class="card" id="card">
+            <h2 id="title"></h2>
+            <p id="msg1"></p>
+            <p id="msg2"></p>
+            <p id="msg3"></p>
+            <div class="sign" id="sign"></div>
+            <div class="reactions" id="reactions">
+                <button data-e="❤️" aria-label="Heart">❤️</button>
+                <button data-e="🥹" aria-label="Touched">🥹</button>
+                <button data-e="🎉" aria-label="Celebrate">🎉</button>
+                <button data-e="😍" aria-label="Love">😍</button>
+                <button data-e="🤗" aria-label="Hug">🤗</button>
+            </div>
+            <div class="count" id="count">Tap any reaction 💕</div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+
+</html> 
